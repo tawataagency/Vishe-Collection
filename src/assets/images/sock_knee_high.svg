@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF7F2"/>
+  <ellipse cx="205" cy="348" rx="108" ry="13" fill="#E6DDD3" opacity="0.55"/>
+  <!-- Back Knee-High Sock -->
+  <g transform="translate(22 0)">
+    <path d="M206 40 C206 34 211 30 218 30 L264 30 C271 30 276 34 276 40 L276 238 C276 266 264 288 242 302 L198 328 C178 340 154 330 148 310 C142 293 152 274 170 263 L206 242 Z" fill="#E9DFD4" stroke="#CFC2B4" stroke-width="2.5"/>
+    <rect x="206" y="48" width="70" height="6" fill="#7F5549"/>
+  </g>
+  <!-- Front Knee-High Sock (Cream Ribbed) -->
+  <g transform="translate(-26 8)">
+    <path d="M152 40 C152 34 157 30 164 30 L210 30 C217 30 222 34 222 40 L222 238 C222 266 210 288 188 302 L144 328 C124 340 100 330 94 310 C88 293 98 274 116 263 L152 242 Z" fill="#FFFDF9" stroke="#D5C8BB" stroke-width="2.5"/>
+    <line x1="166" y1="34" x2="166" y2="256" stroke="#EAE1D7" stroke-width="2"/>
+    <line x1="180" y1="34" x2="180" y2="256" stroke="#EAE1D7" stroke-width="2"/>
+    <line x1="194" y1="34" x2="194" y2="256" stroke="#EAE1D7" stroke-width="2"/>
+    <line x1="208" y1="34" x2="208" y2="256" stroke="#EAE1D7" stroke-width="2"/>
+    <rect x="152" y="48" width="70" height="7" fill="#7F5549"/>
+    <rect x="152" y="61" width="70" height="5" fill="#B5ABA0"/>
+  </g>
+</svg>

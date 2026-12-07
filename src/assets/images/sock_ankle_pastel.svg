@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF7F2"/>
+  <ellipse cx="200" cy="316" rx="115" ry="15" fill="#E6DDD3" opacity="0.55"/>
+  <!-- Three Pastel Ankle Socks Stacked -->
+  <!-- Sage -->
+  <path d="M210 132 L276 132 L276 218 C276 244 264 266 242 280 L198 306 C178 318 154 308 148 288 C142 271 152 252 170 241 L210 218 Z" fill="#DDE5DA" stroke="#BFCBB9" stroke-width="2.5"/>
+  <rect x="210" y="132" width="66" height="24" rx="4" fill="#CBD7C7"/>
+  <!-- Dusty Rose -->
+  <path d="M168 144 L234 144 L234 226 C234 252 222 274 200 288 L156 314 C136 326 112 316 106 296 C100 279 110 260 128 249 L168 226 Z" fill="#F0D8D4" stroke="#DAB9B3" stroke-width="2.5"/>
+  <rect x="168" y="144" width="66" height="24" rx="4" fill="#E6C7C1"/>
+  <!-- Butter Cream -->
+  <path d="M126 154 L192 154 L192 232 C192 258 180 280 158 294 L114 320 C94 332 70 322 64 302 C58 285 68 266 86 255 L126 232 Z" fill="#F9F1D8" stroke="#E2D5B3" stroke-width="2.5"/>
+  <rect x="126" y="154" width="66" height="24" rx="4" fill="#F1E5C0"/>
+  <!-- Minimalist heart detail -->
+  <path d="M159 200 C159 196 164 195 166 198 C168 195 173 196 173 200 C173 204 166 208 166 208 C166 208 159 204 159 200 Z" fill="#9E6254"/>
+</svg>

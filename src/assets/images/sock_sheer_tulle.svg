@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF7F2"/>
+  <ellipse cx="205" cy="336" rx="108" ry="14" fill="#E6DDD3" opacity="0.5"/>
+  <!-- Sheer Tulle Sock Pair -->
+  <g transform="translate(22 0)">
+    <path d="M200 76 C200 70 205 66 212 66 L262 66 C269 66 274 70 274 76 L274 220 C274 248 263 271 240 286 L194 314 C173 326 149 316 142 296 C135 278 145 258 165 246 L200 227 Z" fill="#FFFFFF" fill-opacity="0.65" stroke="#D9CEC5" stroke-width="2"/>
+    <path d="M200 76 C200 70 205 66 212 66 L262 66 C269 66 274 70 274 76 L274 96 L200 96 Z" fill="#E7D8CE"/>
+    <circle cx="226" cy="140" r="4" fill="#C99284"/>
+    <circle cx="250" cy="172" r="3.5" fill="#7F5549"/>
+    <circle cx="222" cy="204" r="4" fill="#C99284"/>
+  </g>
+  <g transform="translate(-26 14)">
+    <path d="M148 76 C148 70 153 66 160 66 L210 66 C217 66 222 70 222 76 L222 220 C222 248 211 271 188 286 L142 314 C121 326 97 316 90 296 C83 278 93 258 113 246 L148 227 Z" fill="#FFFDFB" fill-opacity="0.72" stroke="#D2C4B8" stroke-width="2"/>
+    <path d="M148 76 C148 70 153 66 160 66 L210 66 C217 66 222 70 222 76 L222 96 L148 96 Z" fill="#D8C2B5"/>
+    <!-- Delicate floral & star embroidery -->
+    <g fill="#B97B6E">
+      <circle cx="174" cy="134" r="4"/>
+      <circle cx="182" cy="134" r="4"/>
+      <circle cx="178" cy="127" r="4"/>
+      <circle cx="178" cy="141" r="4"/>
+      <circle cx="178" cy="134" r="3" fill="#F2D194"/>
+    </g>
+    <g fill="#B97B6E">
+      <circle cx="192" cy="184" r="3.5"/>
+      <circle cx="199" cy="184" r="3.5"/>
+      <circle cx="195.5" cy="178" r="3.5"/>
+      <circle cx="195.5" cy="190" r="3.5"/>
+      <circle cx="195.5" cy="184" r="2.5" fill="#F2D194"/>
+    </g>
+    <!-- Cotton toe & heel -->
+    <path d="M142 314 C121 326 97 316 90 296 C86 286 88 276 94 268 L130 302 Z" fill="#EFE6DC"/>
+  </g>
+</svg>
